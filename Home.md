@@ -1,0 +1,17 @@
+Projekat : Aplikacija za elektronsko glasanje na izborima
+
+1. Koliko je korisnika sistema i ko su oni?
+2. Postoje li administratori?
+3. Kako se razlikuje interakcija tih korisnika?
+4. Koje informacije može dobiti koji od korisnika (statistike izlaznosti, ...)?
+5. Da li treba napraviti stranicu koja prije predaje omogućuje provjeru odabranih podataka?
+6. Koje probleme (koji trenutno postoje) je potrebno ukloniti elektronskim izvođenjem izbora?
+7. Postoje li neke mogućnosti koje bi voljeli da sistem posjeduje ili nešto što bi elektronskim načinom glasanja trebalo automatizirati?
+8. Koje uslove korisnici moraju zadovoljiti da bi pristupili glasanju (u slučaju glasača) ?
+9. Koje informacije se trebaju provjeravati u slučaju da administrator želi pristupiti sistemu?
+10. Da li treba postojati posebna stranica sa pravilima na početku glasanja ili ispred svakog "pitanja" treba stajati pravilo?
+11. Koji su koraci koje korisnik (od trenutka kada unese lične podatke do kraja) treba proći? (Koliko zasebnih stranica, kako trebaju biti organizovane, trebaju li dodatni pop-up prozori validirati odabrane podatke i koje, npr."Da li ste sigurni da želite završiti glasanje?").
+12. Objasnite kako treba izgledati aplikacija (koji set boja, kako trebaju izgledati dugmad...)?
+13. Kako treba izgledati administratorski interfejs? Koji korisnici mogu dodavati kandidate na spisak? Da li treba postaviti različite mogućnosti unosa za različit tip izbora (lokalni/opći)?
+14. Koji korisnik posjeduje koja prava pristupa?
+15. Kako treba odvojiti pristup za administratore od pristupa za glasače?(Npr. da zlonamjerni glasač isprobava nasumično podatke administratora i time pokuša mijenjati rezultate izbora?)
