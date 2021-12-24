@@ -16,7 +16,7 @@ Projekat : Aplikacija za elektronsko glasanje na izborima
 14. Koji korisnik posjeduje koja prava pristupa?
 15. Kako treba odvojiti pristup za administratore od pristupa za glasače?(Npr. da zlonamjerni glasač isprobava nasumično podatke administratora i time pokuša mijenjati rezultate izbora?)
 
-
+***
 Odgovori na pitanja:
 1. Od korisnika potrebno je imati glasača i administratora koji ima uvid u statistike i rezultate.
 2. Da, potrebno je omogućiti postojanje administratora koji može pristupiti rezultatima glasanja te sveopćim statistikama, no ne može pristupiti pojedinačnim glasovima niti ih na bilo koji način urediti.
